@@ -1,5 +1,5 @@
 # CIS*2520 F26 Assignment 1 - Makefile
-# Name: Muhammad Shayan   Student ID: 1384496
+# Name: Muhammad Shayan   Student ID: [Redacted]
 # Every command line in a rule starts with a TAB (not spaces).
 
 CC = clang
